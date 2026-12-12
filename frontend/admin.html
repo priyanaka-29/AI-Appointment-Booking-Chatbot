@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Appointment Management</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Appointment Admin</h2>
+
+            <nav>
+                <a href="#dashboard" class="active">Dashboard</a>
+                <a href="#appointments">Appointments</a>
+                <a href="index.html">Chatbot</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="top-header">
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Manage your appointments</p>
+                </div>
+                <div class="admin-profile">
+                    Admin
+                </div>
+            </header>
+
+            <!-- Dashboard Cards -->
+            <section class="stats-container" id="dashboard">
+
+                <div class="stat-card">
+                    <h3>Total Appointments</h3>
+                    <p id="totalAppointments">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <p id="pendingAppointments">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Confirmed</h3>
+                    <p id="confirmedAppointments">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Cancelled</h3>
+                    <p id="cancelledAppointments">0</p>
+                </div>
+
+            </section>
+
+            <!-- Appointments Table -->
+            <section class="appointments-section" id="appointments">
+
+                <div class="section-header">
+                    <h2>All Appointments</h2>
+
+                    <button id="refreshButton" type="button">
+                        Refresh
+                    </button>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Customer Name</th>
+                                <th>Phone Number</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="appointmentsTable">
+                            <tr>
+                                <td colspan="7">Loading appointments...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p id="message"></p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>

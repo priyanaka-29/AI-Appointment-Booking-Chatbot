@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Voice Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <header class="header">
+            <div class="brand-icon">✦</div>
+            <div class="brand-text">
+                <h2>Appointment Assistant</h2>
+                <p>Your personal AI assistant</p>
+            </div>
+            <div class="online-status">
+                <span></span> Online
+            </div>
+        </header>
+
+        <section class="voice-screen">
+
+            <div class="assistant-label">AI VOICE ASSISTANT</div>
+
+            <div class="assistant-avatar" id="assistantAvatar">
+                <div class="outer-ring"></div>
+                <div class="middle-ring"></div>
+
+                <div class="mic-circle" id="micCircle">
+                    <svg id="micIcon" viewBox="0 0 24 24"
+                         width="58" height="58"
+                         fill="none" stroke="currentColor"
+                         stroke-width="1.8" stroke-linecap="round"
+                         stroke-linejoin="round">
+                        <rect x="9" y="2" width="6" height="13" rx="3"></rect>
+                        <path d="M5 10v2a7 7 0 0 0 14 0v-2"></path>
+                        <path d="M12 19v3"></path>
+                        <path d="M8 22h8"></path>
+                    </svg>
+                </div>
+            </div>
+
+            <h1>Appointment Assistant</h1>
+            <p class="voice-description">
+                Speak naturally. I'm here to help you.
+            </p>
+
+            <div class="waveform" id="waveform">
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+            </div>
+
+            <div class="voice-status" id="statusText">
+    <span id="statusIndicator">●</span>
+    Connecting to your assistant...
+</div>
+            <p class="voice-hint" id="voiceHint">
+                Please wait...
+            </p>
+
+            <div class="mic-control">
+                <button id="micButton" type="button"
+                        class="mic-button" title="Tap to speak"
+                        aria-label="Start or stop speaking">
+                    <svg viewBox="0 0 24 24" width="30" height="30"
+                         fill="none" stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round"
+                         stroke-linejoin="round">
+                        <rect x="9" y="2" width="6" height="13" rx="3"></rect>
+                        <path d="M5 10v2a7 7 0 0 0 14 0v-2"></path>
+                        <path d="M12 19v3"></path>
+                        <path d="M8 22h8"></path>
+                    </svg>
+                </button>
+                <p id="micInstruction">Tap the microphone to speak</p>
+            </div>
+
+        </section>
+
+        <section class="transcript-panel">
+
+            <div class="transcript-heading">
+                <div>
+                    <h3>Conversation Transcript</h3>
+                    <p>Your conversation appears here</p>
+                </div>
+                <span class="live-badge">LIVE</span>
+            </div>
+
+            <div class="live-transcript">
+                <span class="transcript-label">YOU · LIVE TRANSCRIPT</span>
+                <p id="liveTranscriptText">
+                    Your speech will appear here...
+                </p>
+            </div>
+
+            <div class="chat-messages" id="chatMessages"></div>
+
+        </section>
+
+        <footer>
+            Powered by AI · Appointment Management System
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
